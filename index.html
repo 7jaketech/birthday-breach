@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Birthday Breach</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ÁUDIO -->
+  <audio id="bgm" src="music.mp3"></audio>
+
+  <!-- LOGIN -->
+  <div class="terminal" id="login">
+    <p>> Secure channel established</p>
+    <p>> Authentication required</p>
+
+    <input type="password" id="password" placeholder="Enter password">
+    <button onclick="unlock()">Execute</button>
+
+    <p id="error"></p>
+  </div>
+
+  <!-- CARTA -->
+  <div class="letter hidden" id="letter">
+    <pre id="text"></pre>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
